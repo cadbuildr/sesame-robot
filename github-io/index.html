@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sesame robot — live CAD</title>
+    <meta
+      name="description"
+      content="Foundation (parametric Python CAD) re-implementation of the Sesame ESP32 quadruped robot, rendered live in the browser via Pyodide + the CADbuildr kernel."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div id="root"></div>
+    <!-- Pyodide loaded ahead of the app bundle; initializeCadPyodideRuntime uses globalThis.loadPyodide. -->
+    <script src="https://cdn.jsdelivr.net/pyodide/v0.29.3/full/pyodide.js"></script>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

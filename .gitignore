@@ -1,0 +1,25 @@
+# Build artifacts
+dist/
+*.egg-info/
+__pycache__/
+.venv/
+
+# Live-render page deps / built wheel copy
+github-io/node_modules/
+github-io/dist/
+github-io/public/local-sesame/
+
+# Generated -- never committed (AGENTS.md: "Generated code is never committed"):
+# * reference/stl/  per-part reference meshes, from the upstream STEP by
+#                   scripts/extract_reference.py
+# * renders/        shaded renders, IoU overlays and the validation report, by
+#                   scripts/render_views.py and scripts/validate.py
+# The committed inputs are reference/manifest.json (bbox / volume / placements
+# extracted from the 31 MB STEP, which is not bundled).
+reference/stl/
+renders/
+.venv/
+__pycache__/
+.pytest_cache/
+dist/
+node_modules/

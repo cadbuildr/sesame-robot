@@ -1,0 +1,3992 @@
+[
+  {
+    "part": "Internal-Frame",
+    "slug": "internal_frame",
+    "count": 1,
+    "size": [
+      79.225,
+      15.7,
+      68.08
+    ],
+    "bbox_min": [
+      -13.593,
+      6.268,
+      -31.657
+    ],
+    "bbox_max": [
+      65.633,
+      21.968,
+      36.423
+    ],
+    "volume": 36256.735,
+    "solids": 1,
+    "placements": [
+      {
+        "label": "Internal-Frame",
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "orientation_deg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "center": [
+          26.02,
+          14.118,
+          2.383
+        ]
+      }
+    ]
+  },
+  {
+    "part": "14500_7_4V_800mAh_Li-ion_Battery-PC003_v2",
+    "slug": "14500_7_4v_800mah_li_ion_battery_pc003_v2",
+    "count": 1,
+    "size": [
+      51.2,
+      16.3,
+      28.4
+    ],
+    "bbox_min": [
+      -0.367,
+      1.858,
+      -11.817
+    ],
+    "bbox_max": [
+      50.833,
+      18.158,
+      16.583
+    ],
+    "volume": 20782.205,
+    "solids": 1,
+    "placements": [
+      {
+        "label": "14500_7_4V_800mAh_Li-ion_Battery-PC003_v2",
+        "position": [
+          50.833,
+          10.008,
+          2.383
+        ],
+        "orientation_deg": [
+          90.0,
+          0.0,
+          90.0
+        ],
+        "center": [
+          25.233,
+          10.008,
+          2.383
+        ]
+      }
+    ]
+  },
+  {
+    "part": "Bottom-Cover",
+    "slug": "bottom_cover",
+    "count": 1,
+    "size": [
+      79.225,
+      7.27,
+      54.243
+    ],
+    "bbox_min": [
+      -13.593,
+      -1.002,
+      -24.738
+    ],
+    "bbox_max": [
+      65.633,
+      6.268,
+      29.505
+    ],
+    "volume": 16967.01,
+    "solids": 1,
+    "placements": [
+      {
+        "label": "Bottom-Cover",
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "orientation_deg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "center": [
+          26.02,
+          2.633,
+          2.383
+        ]
+      }
+    ]
+  },
+  {
+    "part": "COMPOUND",
+    "slug": "compound",
+    "count": 1,
+    "size": [
+      79.225,
+      38.188,
+      37.384
+    ],
+    "bbox_min": [
+      -13.593,
+      21.968,
+      -16.309
+    ],
+    "bbox_max": [
+      65.633,
+      60.156,
+      21.075
+    ],
+    "volume": 15097.071,
+    "solids": 2,
+    "placements": [
+      {
+        "label": "COMPOUND",
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "orientation_deg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "center": [
+          26.02,
+          41.062,
+          2.383
+        ]
+      }
+    ]
+  },
+  {
+    "part": "SG90_-_Micro_Servo_9g_-_Tower_Pro_1_Pea",
+    "slug": "sg90_micro_servo_9g_tower_pro_1_pea",
+    "count": 6,
+    "size": [
+      32.1,
+      29.95,
+      12.4
+    ],
+    "bbox_min": [
+      -9.377,
+      6.168,
+      21.583
+    ],
+    "bbox_max": [
+      22.723,
+      36.118,
+      33.983
+    ],
+    "volume": 7044.998,
+    "solids": 13,
+    "placements": [
+      {
+        "label": "SG90_-_Micro_Servo_9g_-_Tower_Pro_1_Pea",
+        "position": [
+          6.673,
+          16.818,
+          27.783
+        ],
+        "orientation_deg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "center": [
+          6.673,
+          21.143,
+          27.783
+        ]
+      },
+      {
+        "label": "SG90_-_Micro_Servo_9g_-_Tower_Pro_1_Pea",
+        "position": [
+          6.673,
+          16.818,
+          27.783
+        ],
+        "orientation_deg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "center": [
+          6.673,
+          21.143,
+          27.783
+        ]
+      },
+      {
+        "label": "SG90_-_Micro_Servo_9g_-_Tower_Pro_1_Pea",
+        "position": [
+          6.673,
+          16.818,
+          27.783
+        ],
+        "orientation_deg": [
+          -180.0,
+          0.0,
+          -180.0
+        ],
+        "center": [
+          6.673,
+          21.143,
+          27.783
+        ]
+      },
+      {
+        "label": "SG90_-_Micro_Servo_9g_-_Tower_Pro_1_Pea",
+        "position": [
+          6.673,
+          16.818,
+          27.783
+        ],
+        "orientation_deg": [
+          -180.0,
+          0.0,
+          -180.0
+        ],
+        "center": [
+          6.673,
+          21.143,
+          27.783
+        ]
+      },
+      {
+        "label": "SG90_-_Micro_Servo_9g_-_Tower_Pro_1_Pea",
+        "position": [
+          -14.489,
+          28.547,
+          22.633
+        ],
+        "orientation_deg": [
+          90.0,
+          45.0,
+          -90.0
+        ],
+        "center": [
+          -12.491,
+          30.545,
+          22.633
+        ]
+      },
+      {
+        "label": "SG90_-_Micro_Servo_9g_-_Tower_Pro_1_Pea",
+        "position": [
+          0.828,
+          28.547,
+          22.633
+        ],
+        "orientation_deg": [
+          -90.0,
+          45.0,
+          90.0
+        ],
+        "center": [
+          -1.17,
+          30.545,
+          22.633
+        ]
+      }
+    ]
+  },
+  {
+    "part": "SG90_-_Micro_Servo_9g_-_Tower_Pro_1_Pea_Mirror___1_",
+    "slug": "sg90_micro_servo_9g_tower_pro_1_pea_mirror_1",
+    "count": 2,
+    "size": [
+      27.459,
+      32.1,
+      27.459
+    ],
+    "bbox_min": [
+      -41.698,
+      -5.784,
+      36.647
+    ],
+    "bbox_max": [
+      -14.239,
+      26.316,
+      64.106
+    ],
+    "volume": 7044.998,
+    "solids": 13,
+    "placements": [
+      {
+        "label": "SG90_-_Micro_Servo_9g_-_Tower_Pro_1_Pea_Mirror___1_",
+        "position": [
+          -29.966,
+          10.266,
+          48.379
+        ],
+        "orientation_deg": [
+          -0.0,
+          -45.0,
+          -90.0
+        ],
+        "center": [
+          -27.969,
+          10.266,
+          50.377
+        ]
+      },
+      {
+        "label": "SG90_-_Micro_Servo_9g_-_Tower_Pro_1_Pea_Mirror___1_",
+        "position": [
+          -30.089,
+          10.266,
+          -43.49
+        ],
+        "orientation_deg": [
+          0.0,
+          45.0,
+          -90.0
+        ],
+        "center": [
+          -28.091,
+          10.266,
+          -45.488
+        ]
+      }
+    ]
+  },
+  {
+    "part": "femur-joint-L1",
+    "slug": "femur_joint_l1",
+    "count": 1,
+    "size": [
+      36.761,
+      30.48,
+      46.222
+    ],
+    "bbox_min": [
+      -22.185,
+      8.878,
+      21.433
+    ],
+    "bbox_max": [
+      14.577,
+      39.358,
+      67.656
+    ],
+    "volume": 5212.191,
+    "solids": 1,
+    "placements": [
+      {
+        "label": "femur-joint-L1",
+        "position": [
+          18.876,
+          -0.0,
+          12.585
+        ],
+        "orientation_deg": [
+          180.0,
+          45.0,
+          -180.0
+        ],
+        "center": [
+          -3.804,
+          24.118,
+          44.544
+        ]
+      }
+    ]
+  },
+  {
+    "part": "femur-joint-L2",
+    "slug": "femur_joint_l2",
+    "count": 1,
+    "size": [
+      36.761,
+      30.48,
+      46.222
+    ],
+    "bbox_min": [
+      36.87,
+      8.878,
+      21.433
+    ],
+    "bbox_max": [
+      73.631,
+      39.358,
+      67.656
+    ],
+    "volume": 5209.386,
+    "solids": 1,
+    "placements": [
+      {
+        "label": "femur-joint-L2",
+        "position": [
+          32.571,
+          0.0,
+          12.585
+        ],
+        "orientation_deg": [
+          0.0,
+          45.0,
+          -0.0
+        ],
+        "center": [
+          55.251,
+          24.118,
+          44.544
+        ]
+      }
+    ]
+  },
+  {
+    "part": "femur-joint-R1",
+    "slug": "femur_joint_r1",
+    "count": 1,
+    "size": [
+      36.761,
+      30.48,
+      46.222
+    ],
+    "bbox_min": [
+      -22.185,
+      8.878,
+      -62.889
+    ],
+    "bbox_max": [
+      14.577,
+      39.358,
+      -16.667
+    ],
+    "volume": 5207.852,
+    "solids": 1,
+    "placements": [
+      {
+        "label": "femur-joint-R1",
+        "position": [
+          18.876,
+          0.0,
+          -7.819
+        ],
+        "orientation_deg": [
+          -180.0,
+          -45.0,
+          180.0
+        ],
+        "center": [
+          -3.804,
+          24.118,
+          -39.778
+        ]
+      }
+    ]
+  },
+  {
+    "part": "femurjoint-R2",
+    "slug": "femurjoint_r2",
+    "count": 1,
+    "size": [
+      36.761,
+      30.48,
+      46.222
+    ],
+    "bbox_min": [
+      36.87,
+      8.878,
+      -62.889
+    ],
+    "bbox_max": [
+      73.631,
+      39.358,
+      -16.667
+    ],
+    "volume": 5190.981,
+    "solids": 1,
+    "placements": [
+      {
+        "label": "femurjoint-R2",
+        "position": [
+          32.571,
+          -0.0,
+          -7.819
+        ],
+        "orientation_deg": [
+          -0.0,
+          -45.0,
+          0.0
+        ],
+        "center": [
+          55.251,
+          24.118,
+          -39.778
+        ]
+      }
+    ]
+  },
+  {
+    "part": "foot-joint-L4",
+    "slug": "foot_joint_l4",
+    "count": 1,
+    "size": [
+      19.128,
+      58.42,
+      19.128
+    ],
+    "bbox_min": [
+      71.353,
+      -31.832,
+      39.311
+    ],
+    "bbox_max": [
+      90.481,
+      26.588,
+      58.439
+    ],
+    "volume": 4713.075,
+    "solids": 1,
+    "placements": [
+      {
+        "label": "foot-joint-L4",
+        "position": [
+          64.121,
+          75.075,
+          44.136
+        ],
+        "orientation_deg": [
+          90.0,
+          -0.0,
+          -45.0
+        ],
+        "center": [
+          80.917,
+          -2.622,
+          48.875
+        ]
+      }
+    ]
+  },
+  {
+    "part": "foot-joint-R3",
+    "slug": "foot_joint_r3",
+    "count": 1,
+    "size": [
+      19.128,
+      58.42,
+      19.128
+    ],
+    "bbox_min": [
+      -39.379,
+      -31.644,
+      -53.328
+    ],
+    "bbox_max": [
+      -20.251,
+      26.776,
+      -34.2
+    ],
+    "volume": 4712.904,
+    "solids": 1,
+    "placements": [
+      {
+        "label": "foot-joint-R3",
+        "position": [
+          -13.019,
+          75.262,
+          -39.025
+        ],
+        "orientation_deg": [
+          90.0,
+          0.0,
+          135.0
+        ],
+        "center": [
+          -29.815,
+          -2.434,
+          -43.764
+        ]
+      }
+    ]
+  },
+  {
+    "part": "foot-joint-R4",
+    "slug": "foot_joint_r4",
+    "count": 1,
+    "size": [
+      19.128,
+      58.42,
+      19.128
+    ],
+    "bbox_min": [
+      71.353,
+      -31.832,
+      -53.673
+    ],
+    "bbox_max": [
+      90.481,
+      26.588,
+      -34.545
+    ],
+    "volume": 4698.536,
+    "solids": 1,
+    "placements": [
+      {
+        "label": "foot-joint-R4",
+        "position": [
+          64.121,
+          75.075,
+          -39.37
+        ],
+        "orientation_deg": [
+          -90.0,
+          -0.0,
+          -45.0
+        ],
+        "center": [
+          80.917,
+          -2.622,
+          -44.109
+        ]
+      }
+    ]
+  },
+  {
+    "part": "foot-joint-L3",
+    "slug": "foot_joint_l3",
+    "count": 1,
+    "size": [
+      19.128,
+      58.42,
+      19.128
+    ],
+    "bbox_min": [
+      -39.256,
+      -31.644,
+      39.089
+    ],
+    "bbox_max": [
+      -20.128,
+      26.776,
+      58.217
+    ],
+    "volume": 4693.975,
+    "solids": 1,
+    "placements": [
+      {
+        "label": "foot-joint-L3",
+        "position": [
+          -12.896,
+          75.262,
+          43.914
+        ],
+        "orientation_deg": [
+          -90.0,
+          0.0,
+          135.0
+        ],
+        "center": [
+          -29.692,
+          -2.434,
+          48.653
+        ]
+      }
+    ]
+  },
+  {
+    "part": "KCD1-B2_Base",
+    "slug": "kcd1_b2_base",
+    "count": 1,
+    "size": [
+      15.0,
+      23.0,
+      21.4
+    ],
+    "bbox_min": [
+      -7.5,
+      -21.0,
+      -10.7
+    ],
+    "bbox_max": [
+      7.5,
+      2.0,
+      10.7
+    ],
+    "volume": 1724.594,
+    "solids": 4,
+    "placements": [
+      {
+        "label": "KCD1-B2_Base",
+        "position": [
+          -0.0,
+          0.0,
+          0.0
+        ],
+        "orientation_deg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "center": [
+          -0.0,
+          -9.5,
+          0.0
+        ]
+      }
+    ]
+  },
+  {
+    "part": "OLED-128x64-0_96_v1",
+    "slug": "oled_128x64_0_96_v1",
+    "count": 1,
+    "size": [
+      17.87,
+      26.529,
+      26.7
+    ],
+    "bbox_min": [
+      -8.682,
+      26.727,
+      -10.967
+    ],
+    "bbox_max": [
+      9.188,
+      53.256,
+      15.733
+    ],
+    "volume": 1449.353,
+    "solids": 8,
+    "placements": [
+      {
+        "label": "OLED-128x64-0_96_v1",
+        "position": [
+          -2.118,
+          44.36,
+          36.714
+        ],
+        "orientation_deg": [
+          -90.0,
+          -70.0,
+          -90.0
+        ],
+        "center": [
+          0.253,
+          39.991,
+          2.383
+        ]
+      }
+    ]
+  },
+  {
+    "part": "SOLID",
+    "slug": "solid",
+    "count": 1,
+    "size": [
+      25.4,
+      34.3,
+      0.9
+    ],
+    "bbox_min": [
+      -0.0,
+      0.0,
+      -0.05
+    ],
+    "bbox_max": [
+      25.4,
+      34.3,
+      0.85
+    ],
+    "volume": 658.549,
+    "solids": 1,
+    "placements": [
+      {
+        "label": "SOLID",
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "orientation_deg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "center": [
+          12.7,
+          17.15,
+          0.4
+        ]
+      }
+    ]
+  },
+  {
+    "part": "Body_-_PCB",
+    "slug": "body_pcb",
+    "count": 1,
+    "size": [
+      26.3,
+      26.0,
+      1.0
+    ],
+    "bbox_min": [
+      -13.15,
+      -13.0,
+      -0.0
+    ],
+    "bbox_max": [
+      13.15,
+      13.0,
+      1.0
+    ],
+    "volume": 633.554,
+    "solids": 1,
+    "placements": [
+      {
+        "label": "Body_-_PCB",
+        "position": [
+          0.0,
+          -0.0,
+          -0.0
+        ],
+        "orientation_deg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "center": [
+          0.0,
+          -0.0,
+          0.5
+        ]
+      }
+    ]
+  },
+  {
+    "part": "KCD1-B2_Rocker",
+    "slug": "kcd1_b2_rocker",
+    "count": 1,
+    "size": [
+      11.8,
+      12.921,
+      15.823
+    ],
+    "bbox_min": [
+      -5.9,
+      -7.437,
+      -7.906
+    ],
+    "bbox_max": [
+      5.9,
+      5.483,
+      7.917
+    ],
+    "volume": 492.91,
+    "solids": 1,
+    "placements": [
+      {
+        "label": "KCD1-B2_Rocker",
+        "position": [
+          0.0,
+          -0.9,
+          0.0
+        ],
+        "orientation_deg": [
+          14.39,
+          0.0,
+          0.0
+        ],
+        "center": [
+          -0.0,
+          -0.977,
+          0.006
+        ]
+      }
+    ]
+  },
+  {
+    "part": "Body_-_Front_Panel",
+    "slug": "body_front_panel",
+    "count": 1,
+    "size": [
+      24.7,
+      16.5,
+      0.5
+    ],
+    "bbox_min": [
+      -12.35,
+      -8.2,
+      2.0
+    ],
+    "bbox_max": [
+      12.35,
+      8.3,
+      2.5
+    ],
+    "volume": 203.775,
+    "solids": 1,
+    "placements": [
+      {
+        "label": "Body_-_Front_Panel",
+        "position": [
+          0.0,
+          -0.0,
+          2.0
+        ],
+        "orientation_deg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "center": [
+          0.0,
+          0.05,
+          2.25
+        ]
+      }
+    ]
+  },
+  {
+    "part": "Body_-_Back_Panel",
+    "slug": "body_back_panel",
+    "count": 1,
+    "size": [
+      24.7,
+      14.7,
+      0.5
+    ],
+    "bbox_min": [
+      -12.35,
+      -6.4,
+      1.5
+    ],
+    "bbox_max": [
+      12.35,
+      8.3,
+      2.0
+    ],
+    "volume": 181.545,
+    "solids": 1,
+    "placements": [
+      {
+        "label": "Body_-_Back_Panel",
+        "position": [
+          -0.0,
+          -0.0,
+          1.5
+        ],
+        "orientation_deg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "center": [
+          0.0,
+          0.95,
+          1.75
+        ]
+      }
+    ]
+  },
+  {
+    "part": "SG90_-_Micro_Servo_9g_-_Tower_Pro_2_Pea",
+    "slug": "sg90_micro_servo_9g_tower_pro_2_pea",
+    "count": 6,
+    "size": [
+      15.385,
+      3.8,
+      15.385
+    ],
+    "bbox_min": [
+      -10.412,
+      33.018,
+      24.333
+    ],
+    "bbox_max": [
+      4.973,
+      36.818,
+      39.718
+    ],
+    "volume": 155.429,
+    "solids": 1,
+    "placements": [
+      {
+        "label": "SG90_-_Micro_Servo_9g_-_Tower_Pro_2_Pea",
+        "position": [
+          1.523,
+          36.818,
+          27.783
+        ],
+        "orientation_deg": [
+          -0.0,
+          45.0,
+          0.0
+        ],
+        "center": [
+          -2.719,
+          34.918,
+          32.026
+        ]
+      },
+      {
+        "label": "SG90_-_Micro_Servo_9g_-_Tower_Pro_2_Pea",
+        "position": [
+          1.523,
+          36.818,
+          27.783
+        ],
+        "orientation_deg": [
+          0.0,
+          -45.0,
+          0.0
+        ],
+        "center": [
+          -2.719,
+          34.918,
+          23.541
+        ]
+      },
+      {
+        "label": "SG90_-_Micro_Servo_9g_-_Tower_Pro_2_Pea",
+        "position": [
+          11.823,
+          36.818,
+          27.783
+        ],
+        "orientation_deg": [
+          180.0,
+          -45.0,
+          180.0
+        ],
+        "center": [
+          16.066,
+          34.918,
+          23.541
+        ]
+      },
+      {
+        "label": "SG90_-_Micro_Servo_9g_-_Tower_Pro_2_Pea",
+        "position": [
+          11.823,
+          36.818,
+          27.783
+        ],
+        "orientation_deg": [
+          -180.0,
+          45.0,
+          -180.0
+        ],
+        "center": [
+          16.066,
+          34.918,
+          32.026
+        ]
+      },
+      {
+        "label": "SG90_-_Micro_Servo_9g_-_Tower_Pro_2_Pea",
+        "position": [
+          -0.347,
+          42.689,
+          27.783
+        ],
+        "orientation_deg": [
+          -0.0,
+          -0.0,
+          -45.0
+        ],
+        "center": [
+          -5.296,
+          45.8,
+          27.783
+        ]
+      },
+      {
+        "label": "SG90_-_Micro_Servo_9g_-_Tower_Pro_2_Pea",
+        "position": [
+          -13.314,
+          42.689,
+          27.783
+        ],
+        "orientation_deg": [
+          -180.0,
+          0.0,
+          135.0
+        ],
+        "center": [
+          -8.365,
+          45.8,
+          27.783
+        ]
+      }
+    ]
+  },
+  {
+    "part": "USB_type_C_smd_12p_v1",
+    "slug": "usb_type_c_smd_12p_v1",
+    "count": 1,
+    "size": [
+      9.2,
+      7.95,
+      4.471
+    ],
+    "bbox_min": [
+      8.13,
+      -0.014,
+      -0.402
+    ],
+    "bbox_max": [
+      17.33,
+      7.936,
+      4.069
+    ],
+    "volume": 113.006,
+    "solids": 4,
+    "placements": [
+      {
+        "label": "USB_type_C_smd_12p_v1",
+        "position": [
+          12.73,
+          6.336,
+          0.869
+        ],
+        "orientation_deg": [
+          -90.0,
+          0.0,
+          180.0
+        ],
+        "center": [
+          12.73,
+          3.961,
+          1.833
+        ]
+      }
+    ]
+  },
+  {
+    "part": "Body_-_Adhesive_Pad",
+    "slug": "body_adhesive_pad",
+    "count": 1,
+    "size": [
+      15.0,
+      10.0,
+      0.5
+    ],
+    "bbox_min": [
+      -7.5,
+      -4.3,
+      1.0
+    ],
+    "bbox_max": [
+      7.5,
+      5.7,
+      1.5
+    ],
+    "volume": 75.0,
+    "solids": 1,
+    "placements": [
+      {
+        "label": "Body_-_Adhesive_Pad",
+        "position": [
+          -0.0,
+          -0.0,
+          1.0
+        ],
+        "orientation_deg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "center": [
+          -0.0,
+          0.7,
+          1.25
+        ]
+      }
+    ]
+  },
+  {
+    "part": "ESP32-S2_v3",
+    "slug": "esp32_s2_v3",
+    "count": 1,
+    "size": [
+      7.052,
+      7.052,
+      0.875
+    ],
+    "bbox_min": [
+      11.474,
+      14.474,
+      0.8
+    ],
+    "bbox_max": [
+      18.526,
+      21.526,
+      1.675
+    ],
+    "volume": 40.925,
+    "solids": 29,
+    "placements": [
+      {
+        "label": "ESP32-S2_v3",
+        "position": [
+          15.0,
+          18.0,
+          0.8
+        ],
+        "orientation_deg": [
+          -0.0,
+          -0.0,
+          0.0
+        ],
+        "center": [
+          15.0,
+          18.0,
+          1.237
+        ]
+      }
+    ]
+  },
+  {
+    "part": "KCD1-B2_Pin",
+    "slug": "kcd1_b2_pin",
+    "count": 1,
+    "size": [
+      3.0,
+      11.03,
+      4.28
+    ],
+    "bbox_min": [
+      -1.5,
+      -8.582,
+      -2.438
+    ],
+    "bbox_max": [
+      1.5,
+      2.448,
+      1.842
+    ],
+    "volume": 39.08,
+    "solids": 2,
+    "placements": [
+      {
+        "label": "KCD1-B2_Pin",
+        "position": [
+          -0.0,
+          -1.641,
+          -0.19
+        ],
+        "orientation_deg": [
+          14.39,
+          0.0,
+          0.0
+        ],
+        "center": [
+          -0.0,
+          -3.067,
+          -0.298
+        ]
+      }
+    ]
+  },
+  {
+    "part": "KCD1-B2_RContact",
+    "slug": "kcd1_b2_rcontact",
+    "count": 1,
+    "size": [
+      7.62,
+      4.001,
+      14.129
+    ],
+    "bbox_min": [
+      -3.81,
+      -10.3,
+      -7.336
+    ],
+    "bbox_max": [
+      3.81,
+      -6.299,
+      6.793
+    ],
+    "volume": 38.061,
+    "solids": 1,
+    "placements": [
+      {
+        "label": "KCD1-B2_RContact",
+        "position": [
+          0.0,
+          -8.843,
+          -0.134
+        ],
+        "orientation_deg": [
+          -12.01,
+          -0.0,
+          -0.0
+        ],
+        "center": [
+          0.0,
+          -8.3,
+          -0.272
+        ]
+      }
+    ]
+  },
+  {
+    "part": "uController_Reset_Button_v1",
+    "slug": "ucontroller_reset_button_v1",
+    "count": 2,
+    "size": [
+      3.5,
+      4.6,
+      1.5
+    ],
+    "bbox_min": [
+      1.0,
+      1.13,
+      0.8
+    ],
+    "bbox_max": [
+      4.5,
+      5.73,
+      2.3
+    ],
+    "volume": 35.88,
+    "solids": 2,
+    "placements": [
+      {
+        "label": "uController_Reset_Button_v1",
+        "position": [
+          152.157,
+          -56.412,
+          44.48
+        ],
+        "orientation_deg": [
+          -90.0,
+          -0.0,
+          0.0
+        ],
+        "center": [
+          2.75,
+          3.43,
+          1.55
+        ]
+      },
+      {
+        "label": "uController_Reset_Button_v1",
+        "position": [
+          -124.757,
+          63.271,
+          44.48
+        ],
+        "orientation_deg": [
+          90.0,
+          0.0,
+          -180.0
+        ],
+        "center": [
+          24.65,
+          3.43,
+          1.55
+        ]
+      }
+    ]
+  },
+  {
+    "part": "Extrude_-_Annular_Rings",
+    "slug": "extrude_annular_rings",
+    "count": 1,
+    "size": [
+      25.5,
+      25.5,
+      1.1
+    ],
+    "bbox_min": [
+      -12.75,
+      -12.75,
+      -0.05
+    ],
+    "bbox_max": [
+      12.75,
+      12.75,
+      1.05
+    ],
+    "volume": 33.29,
+    "solids": 8,
+    "placements": [
+      {
+        "label": "Extrude_-_Annular_Rings",
+        "position": [
+          -0.0,
+          -0.0,
+          -0.05
+        ],
+        "orientation_deg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "center": [
+          -0.0,
+          -0.0,
+          0.5
+        ]
+      }
+    ]
+  },
+  {
+    "part": "92000A011_Passivated_18-8_Stainless_Steel_Pan_Head_Phillips_Screws",
+    "slug": "92000a011_passivated_18_8_stainless_steel_pan_head_phillips_screws",
+    "count": 16,
+    "size": [
+      5.435,
+      4.0,
+      5.435
+    ],
+    "bbox_min": [
+      -28.189,
+      22.166,
+      50.157
+    ],
+    "bbox_max": [
+      -22.753,
+      26.166,
+      55.592
+    ],
+    "volume": 25.28,
+    "solids": 1,
+    "placements": [
+      {
+        "label": "92000A011_Passivated_18-8_Stainless_Steel_Pan_Head_Phillips_Screws",
+        "position": [
+          -25.643,
+          24.166,
+          52.702
+        ],
+        "orientation_deg": [
+          0.0,
+          45.0,
+          180.0
+        ],
+        "center": [
+          -25.471,
+          24.166,
+          52.874
+        ]
+      },
+      {
+        "label": "92000A011_Passivated_18-8_Stainless_Steel_Pan_Head_Phillips_Screws",
+        "position": [
+          20.573,
+          22.931,
+          -23.017
+        ],
+        "orientation_deg": [
+          -90.0,
+          0.0,
+          0.0
+        ],
+        "center": [
+          20.573,
+          22.913,
+          -23.017
+        ]
+      },
+      {
+        "label": "92000A011_Passivated_18-8_Stainless_Steel_Pan_Head_Phillips_Screws",
+        "position": [
+          -7.227,
+          22.931,
+          -23.017
+        ],
+        "orientation_deg": [
+          -90.0,
+          0.0,
+          0.0
+        ],
+        "center": [
+          -7.227,
+          22.913,
+          -23.017
+        ]
+      },
+      {
+        "label": "92000A011_Passivated_18-8_Stainless_Steel_Pan_Head_Phillips_Screws",
+        "position": [
+          30.873,
+          22.931,
+          -23.017
+        ],
+        "orientation_deg": [
+          -90.0,
+          0.0,
+          -0.0
+        ],
+        "center": [
+          30.873,
+          22.913,
+          -23.017
+        ]
+      },
+      {
+        "label": "92000A011_Passivated_18-8_Stainless_Steel_Pan_Head_Phillips_Screws",
+        "position": [
+          76.868,
+          23.978,
+          52.924
+        ],
+        "orientation_deg": [
+          0.0,
+          -45.0,
+          0.0
+        ],
+        "center": [
+          76.696,
+          23.978,
+          53.096
+        ]
+      },
+      {
+        "label": "92000A011_Passivated_18-8_Stainless_Steel_Pan_Head_Phillips_Screws",
+        "position": [
+          76.868,
+          -3.822,
+          52.924
+        ],
+        "orientation_deg": [
+          -0.0,
+          -45.0,
+          -0.0
+        ],
+        "center": [
+          76.696,
+          -3.822,
+          53.096
+        ]
+      },
+      {
+        "label": "92000A011_Passivated_18-8_Stainless_Steel_Pan_Head_Phillips_Screws",
+        "position": [
+          76.868,
+          -3.822,
+          -48.158
+        ],
+        "orientation_deg": [
+          180.0,
+          -45.0,
+          180.0
+        ],
+        "center": [
+          76.696,
+          -3.822,
+          -48.33
+        ]
+      },
+      {
+        "label": "92000A011_Passivated_18-8_Stainless_Steel_Pan_Head_Phillips_Screws",
+        "position": [
+          -25.643,
+          -3.634,
+          52.702
+        ],
+        "orientation_deg": [
+          0.0,
+          45.0,
+          180.0
+        ],
+        "center": [
+          -25.471,
+          -3.634,
+          52.874
+        ]
+      },
+      {
+        "label": "92000A011_Passivated_18-8_Stainless_Steel_Pan_Head_Phillips_Screws",
+        "position": [
+          -25.766,
+          24.166,
+          -47.813
+        ],
+        "orientation_deg": [
+          -180.0,
+          45.0,
+          0.0
+        ],
+        "center": [
+          -25.594,
+          24.166,
+          -47.985
+        ]
+      },
+      {
+        "label": "92000A011_Passivated_18-8_Stainless_Steel_Pan_Head_Phillips_Screws",
+        "position": [
+          20.764,
+          22.916,
+          27.504
+        ],
+        "orientation_deg": [
+          -90.0,
+          0.0,
+          -0.0
+        ],
+        "center": [
+          20.764,
+          22.898,
+          27.504
+        ]
+      },
+      {
+        "label": "92000A011_Passivated_18-8_Stainless_Steel_Pan_Head_Phillips_Screws",
+        "position": [
+          58.673,
+          22.931,
+          -23.017
+        ],
+        "orientation_deg": [
+          -90.0,
+          0.0,
+          -0.0
+        ],
+        "center": [
+          58.673,
+          22.913,
+          -23.017
+        ]
+      },
+      {
+        "label": "92000A011_Passivated_18-8_Stainless_Steel_Pan_Head_Phillips_Screws",
+        "position": [
+          58.673,
+          22.931,
+          27.783
+        ],
+        "orientation_deg": [
+          -90.0,
+          0.0,
+          -0.0
+        ],
+        "center": [
+          58.673,
+          22.913,
+          27.783
+        ]
+      },
+      {
+        "label": "92000A011_Passivated_18-8_Stainless_Steel_Pan_Head_Phillips_Screws",
+        "position": [
+          -7.227,
+          22.931,
+          27.783
+        ],
+        "orientation_deg": [
+          -90.0,
+          0.0,
+          0.0
+        ],
+        "center": [
+          -7.227,
+          22.913,
+          27.783
+        ]
+      },
+      {
+        "label": "92000A011_Passivated_18-8_Stainless_Steel_Pan_Head_Phillips_Screws",
+        "position": [
+          30.873,
+          22.931,
+          27.783
+        ],
+        "orientation_deg": [
+          -90.0,
+          0.0,
+          -0.0
+        ],
+        "center": [
+          30.873,
+          22.913,
+          27.783
+        ]
+      },
+      {
+        "label": "92000A011_Passivated_18-8_Stainless_Steel_Pan_Head_Phillips_Screws",
+        "position": [
+          76.868,
+          23.978,
+          -48.158
+        ],
+        "orientation_deg": [
+          180.0,
+          -45.0,
+          180.0
+        ],
+        "center": [
+          76.696,
+          23.978,
+          -48.33
+        ]
+      },
+      {
+        "label": "92000A011_Passivated_18-8_Stainless_Steel_Pan_Head_Phillips_Screws",
+        "position": [
+          -25.766,
+          -3.634,
+          -47.813
+        ],
+        "orientation_deg": [
+          180.0,
+          45.0,
+          0.0
+        ],
+        "center": [
+          -25.594,
+          -3.634,
+          -47.985
+        ]
+      }
+    ]
+  },
+  {
+    "part": "Bottom_Text",
+    "slug": "bottom_text",
+    "count": 1,
+    "size": [
+      15.064,
+      25.652,
+      0.05
+    ],
+    "bbox_min": [
+      4.987,
+      1.348,
+      -0.05
+    ],
+    "bbox_max": [
+      20.051,
+      27.0,
+      0.0
+    ],
+    "volume": null,
+    "solids": 95,
+    "placements": [
+      {
+        "label": "Bottom_Text",
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "orientation_deg": [
+          -0.0,
+          0.0,
+          0.0
+        ],
+        "center": [
+          12.519,
+          14.174,
+          -0.025
+        ]
+      }
+    ]
+  },
+  {
+    "part": "Body_-_Protective_Foil",
+    "slug": "body_protective_foil",
+    "count": 1,
+    "size": [
+      24.7,
+      14.7,
+      0.05
+    ],
+    "bbox_min": [
+      -12.35,
+      -6.4,
+      2.5
+    ],
+    "bbox_max": [
+      12.35,
+      8.3,
+      2.55
+    ],
+    "volume": 18.154,
+    "solids": 1,
+    "placements": [
+      {
+        "label": "Body_-_Protective_Foil",
+        "position": [
+          0.0,
+          0.0,
+          2.5
+        ],
+        "orientation_deg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "center": [
+          0.0,
+          0.95,
+          2.525
+        ]
+      }
+    ]
+  },
+  {
+    "part": "Body_-_Flex_Connector_Terminals",
+    "slug": "body_flex_connector_terminals",
+    "count": 1,
+    "size": [
+      22.0,
+      8.294,
+      0.1
+    ],
+    "bbox_min": [
+      -11.0,
+      -12.994,
+      -0.1
+    ],
+    "bbox_max": [
+      11.0,
+      -4.7,
+      -0.0
+    ],
+    "volume": 15.348,
+    "solids": 1,
+    "placements": [
+      {
+        "label": "Body_-_Flex_Connector_Terminals",
+        "position": [
+          -0.0,
+          -0.0,
+          -0.1
+        ],
+        "orientation_deg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "center": [
+          0.0,
+          -8.847,
+          -0.05
+        ]
+      }
+    ]
+  },
+  {
+    "part": "91420A001_Steel_Phillips_Flat_Head_Screws",
+    "slug": "91420a001_steel_phillips_flat_head_screws",
+    "count": 16,
+    "size": [
+      3.8,
+      4.0,
+      3.8
+    ],
+    "bbox_min": [
+      -8.459,
+      35.358,
+      33.965
+    ],
+    "bbox_max": [
+      -4.659,
+      39.358,
+      37.765
+    ],
+    "volume": 12.28,
+    "solids": 1,
+    "placements": [
+      {
+        "label": "91420A001_Steel_Phillips_Flat_Head_Screws",
+        "position": [
+          -6.559,
+          38.158,
+          35.865
+        ],
+        "orientation_deg": [
+          -90.0,
+          0.0,
+          -45.0
+        ],
+        "center": [
+          -6.559,
+          37.358,
+          35.865
+        ]
+      },
+      {
+        "label": "91420A001_Steel_Phillips_Flat_Head_Screws",
+        "position": [
+          49.923,
+          38.158,
+          27.783
+        ],
+        "orientation_deg": [
+          -90.0,
+          0.0,
+          45.0
+        ],
+        "center": [
+          49.923,
+          37.358,
+          27.783
+        ]
+      },
+      {
+        "label": "91420A001_Steel_Phillips_Flat_Head_Screws",
+        "position": [
+          -7.407,
+          15.228,
+          -50.007
+        ],
+        "orientation_deg": [
+          -180.0,
+          45.0,
+          90.0
+        ],
+        "center": [
+          -7.549,
+          15.228,
+          -49.866
+        ]
+      },
+      {
+        "label": "91420A001_Steel_Phillips_Flat_Head_Screws",
+        "position": [
+          58.854,
+          15.228,
+          54.773
+        ],
+        "orientation_deg": [
+          -0.0,
+          -45.0,
+          90.0
+        ],
+        "center": [
+          58.995,
+          15.228,
+          54.632
+        ]
+      },
+      {
+        "label": "91420A001_Steel_Phillips_Flat_Head_Screws",
+        "position": [
+          58.006,
+          38.158,
+          35.865
+        ],
+        "orientation_deg": [
+          -90.0,
+          0.0,
+          45.0
+        ],
+        "center": [
+          58.006,
+          37.358,
+          35.865
+        ]
+      },
+      {
+        "label": "91420A001_Steel_Phillips_Flat_Head_Screws",
+        "position": [
+          1.523,
+          38.158,
+          -23.017
+        ],
+        "orientation_deg": [
+          -90.0,
+          0.0,
+          45.0
+        ],
+        "center": [
+          1.523,
+          37.358,
+          -23.017
+        ]
+      },
+      {
+        "label": "91420A001_Steel_Phillips_Flat_Head_Screws",
+        "position": [
+          66.936,
+          15.228,
+          62.856
+        ],
+        "orientation_deg": [
+          0.0,
+          -45.0,
+          90.0
+        ],
+        "center": [
+          67.078,
+          15.228,
+          62.714
+        ]
+      },
+      {
+        "label": "91420A001_Steel_Phillips_Flat_Head_Screws",
+        "position": [
+          -6.559,
+          38.158,
+          -31.099
+        ],
+        "orientation_deg": [
+          -90.0,
+          0.0,
+          45.0
+        ],
+        "center": [
+          -6.559,
+          37.358,
+          -31.099
+        ]
+      },
+      {
+        "label": "91420A001_Steel_Phillips_Flat_Head_Screws",
+        "position": [
+          -15.49,
+          15.228,
+          -58.089
+        ],
+        "orientation_deg": [
+          -180.0,
+          45.0,
+          90.0
+        ],
+        "center": [
+          -15.631,
+          15.228,
+          -57.948
+        ]
+      },
+      {
+        "label": "91420A001_Steel_Phillips_Flat_Head_Screws",
+        "position": [
+          -7.407,
+          15.228,
+          54.773
+        ],
+        "orientation_deg": [
+          0.0,
+          45.0,
+          90.0
+        ],
+        "center": [
+          -7.549,
+          15.228,
+          54.632
+        ]
+      },
+      {
+        "label": "91420A001_Steel_Phillips_Flat_Head_Screws",
+        "position": [
+          66.936,
+          15.228,
+          -58.089
+        ],
+        "orientation_deg": [
+          180.0,
+          -45.0,
+          90.0
+        ],
+        "center": [
+          67.078,
+          15.228,
+          -57.948
+        ]
+      },
+      {
+        "label": "91420A001_Steel_Phillips_Flat_Head_Screws",
+        "position": [
+          58.854,
+          15.228,
+          -50.007
+        ],
+        "orientation_deg": [
+          180.0,
+          -45.0,
+          90.0
+        ],
+        "center": [
+          58.995,
+          15.228,
+          -49.866
+        ]
+      },
+      {
+        "label": "91420A001_Steel_Phillips_Flat_Head_Screws",
+        "position": [
+          49.923,
+          38.158,
+          -23.017
+        ],
+        "orientation_deg": [
+          -90.0,
+          0.0,
+          -45.0
+        ],
+        "center": [
+          49.923,
+          37.358,
+          -23.017
+        ]
+      },
+      {
+        "label": "91420A001_Steel_Phillips_Flat_Head_Screws",
+        "position": [
+          58.006,
+          38.158,
+          -31.099
+        ],
+        "orientation_deg": [
+          -90.0,
+          0.0,
+          -45.0
+        ],
+        "center": [
+          58.006,
+          37.358,
+          -31.099
+        ]
+      },
+      {
+        "label": "91420A001_Steel_Phillips_Flat_Head_Screws",
+        "position": [
+          1.523,
+          38.158,
+          27.783
+        ],
+        "orientation_deg": [
+          -90.0,
+          0.0,
+          -45.0
+        ],
+        "center": [
+          1.523,
+          37.358,
+          27.783
+        ]
+      },
+      {
+        "label": "91420A001_Steel_Phillips_Flat_Head_Screws",
+        "position": [
+          -15.49,
+          15.228,
+          62.856
+        ],
+        "orientation_deg": [
+          0.0,
+          45.0,
+          90.0
+        ],
+        "center": [
+          -15.631,
+          15.228,
+          62.714
+        ]
+      }
+    ]
+  },
+  {
+    "part": "Body_-_Flex_Connector_Bend",
+    "slug": "body_flex_connector_bend",
+    "count": 1,
+    "size": [
+      8.5,
+      7.6,
+      2.2
+    ],
+    "bbox_min": [
+      -4.25,
+      -14.0,
+      -0.1
+    ],
+    "bbox_max": [
+      4.25,
+      -6.4,
+      2.1
+    ],
+    "volume": 8.414,
+    "solids": 1,
+    "placements": [
+      {
+        "label": "Body_-_Flex_Connector_Bend",
+        "position": [
+          0.0,
+          -0.0,
+          2.0
+        ],
+        "orientation_deg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "center": [
+          0.0,
+          -10.2,
+          1.0
+        ]
+      }
+    ]
+  },
+  {
+    "part": "ME6211-SOT23_v1",
+    "slug": "me6211_sot23_v1",
+    "count": 1,
+    "size": [
+      3.1,
+      3.2,
+      1.11
+    ],
+    "bbox_min": [
+      5.581,
+      9.622,
+      0.8
+    ],
+    "bbox_max": [
+      8.681,
+      12.822,
+      1.91
+    ],
+    "volume": 6.121,
+    "solids": 1,
+    "placements": [
+      {
+        "label": "ME6211-SOT23_v1",
+        "position": [
+          8.681,
+          10.322,
+          0.9
+        ],
+        "orientation_deg": [
+          -0.0,
+          -0.0,
+          90.0
+        ],
+        "center": [
+          7.131,
+          11.222,
+          1.355
+        ]
+      }
+    ]
+  },
+  {
+    "part": "40_00_MHz_Oscillator_v1",
+    "slug": "40_00_mhz_oscillator_v1",
+    "count": 1,
+    "size": [
+      3.2,
+      2.5,
+      0.565
+    ],
+    "bbox_min": [
+      15.45,
+      22.923,
+      0.802
+    ],
+    "bbox_max": [
+      18.65,
+      25.423,
+      1.367
+    ],
+    "volume": 4.115,
+    "solids": 3,
+    "placements": [
+      {
+        "label": "40_00_MHz_Oscillator_v1",
+        "position": [
+          17.05,
+          24.173,
+          0.802
+        ],
+        "orientation_deg": [
+          -90.0,
+          0.0,
+          180.0
+        ],
+        "center": [
+          17.05,
+          24.173,
+          1.084
+        ]
+      }
+    ]
+  },
+  {
+    "part": "Body_-_Black_Tape",
+    "slug": "body_black_tape",
+    "count": 1,
+    "size": [
+      12.0,
+      5.88,
+      0.435
+    ],
+    "bbox_min": [
+      -6.0,
+      -12.28,
+      2.115
+    ],
+    "bbox_max": [
+      6.0,
+      -6.4,
+      2.55
+    ],
+    "volume": 2.453,
+    "solids": 1,
+    "placements": [
+      {
+        "label": "Body_-_Black_Tape",
+        "position": [
+          0.0,
+          0.0,
+          2.5
+        ],
+        "orientation_deg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "center": [
+          0.0,
+          -9.34,
+          2.332
+        ]
+      }
+    ]
+  },
+  {
+    "part": "Part_3__1_",
+    "slug": "part_3_1",
+    "count": 3,
+    "size": [
+      1.4,
+      0.77,
+      0.77
+    ],
+    "bbox_min": [
+      -0.7,
+      -0.385,
+      0.015
+    ],
+    "bbox_max": [
+      0.7,
+      0.385,
+      0.785
+    ],
+    "volume": 0.829,
+    "solids": 1,
+    "placements": [
+      {
+        "label": "Part_3__1_",
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "orientation_deg": [
+          -0.0,
+          0.0,
+          0.0
+        ],
+        "center": [
+          0.0,
+          0.0,
+          0.4
+        ]
+      },
+      {
+        "label": "Part_3__1_",
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "orientation_deg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "center": [
+          0.0,
+          0.0,
+          0.4
+        ]
+      },
+      {
+        "label": "Part_3__1_",
+        "position": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "orientation_deg": [
+          0.0,
+          0.0,
+          -0.0
+        ],
+        "center": [
+          0.0,
+          -0.0,
+          0.4
+        ]
+      }
+    ]
+  },
+  {
+    "part": "Pads",
+    "slug": "pads",
+    "count": 1,
+    "size": [
+      4.04,
+      19.277,
+      0.05
+    ],
+    "bbox_min": [
+      0.5,
+      7.923,
+      0.8
+    ],
+    "bbox_max": [
+      4.54,
+      27.2,
+      0.85
+    ],
+    "volume": 0.81,
+    "solids": 16,
+    "placements": [
+      {
+        "label": "Pads",
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "orientation_deg": [
+          -0.0,
+          0.0,
+          0.0
+        ],
+        "center": [
+          2.52,
+          17.562,
+          0.825
+        ]
+      }
+    ]
+  },
+  {
+    "part": "Pads2",
+    "slug": "pads2",
+    "count": 1,
+    "size": [
+      4.04,
+      19.277,
+      0.05
+    ],
+    "bbox_min": [
+      20.86,
+      7.923,
+      0.8
+    ],
+    "bbox_max": [
+      24.9,
+      27.2,
+      0.85
+    ],
+    "volume": 0.81,
+    "solids": 16,
+    "placements": [
+      {
+        "label": "Pads2",
+        "position": [
+          25.4,
+          -0.0,
+          0.0
+        ],
+        "orientation_deg": [
+          180.0,
+          0.0,
+          180.0
+        ],
+        "center": [
+          22.88,
+          17.562,
+          0.825
+        ]
+      }
+    ]
+  },
+  {
+    "part": "Pads3",
+    "slug": "pads3",
+    "count": 1,
+    "size": [
+      4.04,
+      19.277,
+      0.05
+    ],
+    "bbox_min": [
+      0.5,
+      7.923,
+      -0.05
+    ],
+    "bbox_max": [
+      4.54,
+      27.2,
+      0.0
+    ],
+    "volume": 0.81,
+    "solids": 16,
+    "placements": [
+      {
+        "label": "Pads3",
+        "position": [
+          0.0,
+          0.0,
+          0.8
+        ],
+        "orientation_deg": [
+          -0.0,
+          0.0,
+          0.0
+        ],
+        "center": [
+          2.52,
+          17.562,
+          -0.025
+        ]
+      }
+    ]
+  },
+  {
+    "part": "Pads4",
+    "slug": "pads4",
+    "count": 1,
+    "size": [
+      4.04,
+      19.277,
+      0.05
+    ],
+    "bbox_min": [
+      20.86,
+      7.923,
+      -0.05
+    ],
+    "bbox_max": [
+      24.9,
+      27.2,
+      0.0
+    ],
+    "volume": 0.81,
+    "solids": 16,
+    "placements": [
+      {
+        "label": "Pads4",
+        "position": [
+          25.4,
+          -0.0,
+          0.8
+        ],
+        "orientation_deg": [
+          180.0,
+          0.0,
+          180.0
+        ],
+        "center": [
+          22.88,
+          17.562,
+          -0.025
+        ]
+      }
+    ]
+  },
+  {
+    "part": "Top_Text",
+    "slug": "top_text",
+    "count": 1,
+    "size": [
+      17.518,
+      21.318,
+      0.05
+    ],
+    "bbox_min": [
+      5.082,
+      1.806,
+      0.8
+    ],
+    "bbox_max": [
+      22.6,
+      23.124,
+      0.85
+    ],
+    "volume": 0.678,
+    "solids": 12,
+    "placements": [
+      {
+        "label": "Top_Text",
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "orientation_deg": [
+          -0.0,
+          0.0,
+          0.0
+        ],
+        "center": [
+          13.841,
+          12.465,
+          0.825
+        ]
+      }
+    ]
+  },
+  {
+    "part": "Body_-_Screen_Border",
+    "slug": "body_screen_border",
+    "count": 1,
+    "size": [
+      24.7,
+      14.7,
+      0.01
+    ],
+    "bbox_min": [
+      -12.35,
+      -6.4,
+      2.5
+    ],
+    "bbox_max": [
+      12.35,
+      8.3,
+      2.51
+    ],
+    "volume": 0.398,
+    "solids": 1,
+    "placements": [
+      {
+        "label": "Body_-_Screen_Border",
+        "position": [
+          0.0,
+          0.0,
+          2.5
+        ],
+        "orientation_deg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "center": [
+          0.0,
+          0.95,
+          2.505
+        ]
+      }
+    ]
+  },
+  {
+    "part": "Body",
+    "slug": "body",
+    "count": 1,
+    "size": [
+      1.1,
+      0.8,
+      0.37
+    ],
+    "bbox_min": [
+      -0.55,
+      -0.4,
+      0.18
+    ],
+    "bbox_max": [
+      0.55,
+      0.4,
+      0.55
+    ],
+    "volume": 0.317,
+    "solids": 1,
+    "placements": [
+      {
+        "label": "Body",
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "orientation_deg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "center": [
+          0.0,
+          0.0,
+          0.365
+        ]
+      }
+    ]
+  },
+  {
+    "part": "Base",
+    "slug": "base",
+    "count": 1,
+    "size": [
+      1.6,
+      0.8,
+      0.14
+    ],
+    "bbox_min": [
+      -0.8,
+      -0.4,
+      0.02
+    ],
+    "bbox_max": [
+      0.8,
+      0.4,
+      0.16
+    ],
+    "volume": 0.169,
+    "solids": 1,
+    "placements": [
+      {
+        "label": "Base",
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "orientation_deg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "center": [
+          0.0,
+          0.0,
+          0.09
+        ]
+      }
+    ]
+  },
+  {
+    "part": "Part_2__1_",
+    "slug": "part_2_1",
+    "count": 3,
+    "size": [
+      0.2,
+      0.8,
+      0.8
+    ],
+    "bbox_min": [
+      0.6,
+      -0.4,
+      -0.0
+    ],
+    "bbox_max": [
+      0.8,
+      0.4,
+      0.8
+    ],
+    "volume": 0.127,
+    "solids": 1,
+    "placements": [
+      {
+        "label": "Part_2__1_",
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "orientation_deg": [
+          -0.0,
+          0.0,
+          0.0
+        ],
+        "center": [
+          0.7,
+          0.0,
+          0.4
+        ]
+      },
+      {
+        "label": "Part_2__1_",
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "orientation_deg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "center": [
+          0.7,
+          0.0,
+          0.4
+        ]
+      },
+      {
+        "label": "Part_2__1_",
+        "position": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "orientation_deg": [
+          0.0,
+          0.0,
+          -0.0
+        ],
+        "center": [
+          0.7,
+          -0.0,
+          0.4
+        ]
+      }
+    ]
+  },
+  {
+    "part": "Part_1__1_",
+    "slug": "part_1_1",
+    "count": 3,
+    "size": [
+      0.2,
+      0.8,
+      0.8
+    ],
+    "bbox_min": [
+      -0.8,
+      -0.4,
+      -0.0
+    ],
+    "bbox_max": [
+      -0.6,
+      0.4,
+      0.8
+    ],
+    "volume": 0.127,
+    "solids": 1,
+    "placements": [
+      {
+        "label": "Part_1__1_",
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "orientation_deg": [
+          -0.0,
+          0.0,
+          0.0
+        ],
+        "center": [
+          -0.7,
+          0.0,
+          0.4
+        ]
+      },
+      {
+        "label": "Part_1__1_",
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "orientation_deg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "center": [
+          -0.7,
+          0.0,
+          0.4
+        ]
+      },
+      {
+        "label": "Part_1__1_",
+        "position": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "orientation_deg": [
+          0.0,
+          0.0,
+          -0.0
+        ],
+        "center": [
+          -0.7,
+          -0.0,
+          0.4
+        ]
+      }
+    ]
+  },
+  {
+    "part": "Part",
+    "slug": "part",
+    "count": 39,
+    "size": [
+      0.5,
+      0.29,
+      0.197
+    ],
+    "bbox_min": [
+      -0.25,
+      -0.145,
+      0.001
+    ],
+    "bbox_max": [
+      0.25,
+      0.145,
+      0.199
+    ],
+    "volume": 0.028,
+    "solids": 1,
+    "placements": [
+      {
+        "label": "Part_3",
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "orientation_deg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "center": [
+          0.0,
+          0.0,
+          0.1
+        ]
+      },
+      {
+        "label": "Part_2",
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "orientation_deg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "center": [
+          0.25,
+          0.0,
+          0.1
+        ]
+      },
+      {
+        "label": "Part_1",
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "orientation_deg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "center": [
+          -0.25,
+          0.0,
+          0.1
+        ]
+      },
+      {
+        "label": "Part_3",
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "orientation_deg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "center": [
+          0.0,
+          0.0,
+          0.1
+        ]
+      },
+      {
+        "label": "Part_2",
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "orientation_deg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "center": [
+          0.25,
+          0.0,
+          0.1
+        ]
+      },
+      {
+        "label": "Part_1",
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "orientation_deg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "center": [
+          -0.25,
+          0.0,
+          0.1
+        ]
+      },
+      {
+        "label": "Part_3",
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "orientation_deg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "center": [
+          0.0,
+          0.0,
+          0.1
+        ]
+      },
+      {
+        "label": "Part_2",
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "orientation_deg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "center": [
+          0.25,
+          0.0,
+          0.1
+        ]
+      },
+      {
+        "label": "Part_1",
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "orientation_deg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "center": [
+          -0.25,
+          0.0,
+          0.1
+        ]
+      },
+      {
+        "label": "Part_3",
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "orientation_deg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "center": [
+          0.0,
+          0.0,
+          0.1
+        ]
+      },
+      {
+        "label": "Part_2",
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "orientation_deg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "center": [
+          0.25,
+          0.0,
+          0.1
+        ]
+      },
+      {
+        "label": "Part_1",
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "orientation_deg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "center": [
+          -0.25,
+          0.0,
+          0.1
+        ]
+      },
+      {
+        "label": "Part_3",
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "orientation_deg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "center": [
+          0.0,
+          0.0,
+          0.1
+        ]
+      },
+      {
+        "label": "Part_2",
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "orientation_deg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "center": [
+          0.25,
+          0.0,
+          0.1
+        ]
+      },
+      {
+        "label": "Part_1",
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "orientation_deg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "center": [
+          -0.25,
+          0.0,
+          0.1
+        ]
+      },
+      {
+        "label": "Part_3",
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "orientation_deg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "center": [
+          0.0,
+          0.0,
+          0.1
+        ]
+      },
+      {
+        "label": "Part_2",
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "orientation_deg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "center": [
+          0.25,
+          0.0,
+          0.1
+        ]
+      },
+      {
+        "label": "Part_1",
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "orientation_deg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "center": [
+          -0.25,
+          0.0,
+          0.1
+        ]
+      },
+      {
+        "label": "Part_3",
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "orientation_deg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "center": [
+          0.0,
+          0.0,
+          0.1
+        ]
+      },
+      {
+        "label": "Part_2",
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "orientation_deg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "center": [
+          0.25,
+          0.0,
+          0.1
+        ]
+      },
+      {
+        "label": "Part_1",
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "orientation_deg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "center": [
+          -0.25,
+          0.0,
+          0.1
+        ]
+      },
+      {
+        "label": "Part_3",
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "orientation_deg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "center": [
+          0.0,
+          0.0,
+          0.1
+        ]
+      },
+      {
+        "label": "Part_2",
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "orientation_deg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "center": [
+          0.25,
+          0.0,
+          0.1
+        ]
+      },
+      {
+        "label": "Part_1",
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "orientation_deg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "center": [
+          -0.25,
+          0.0,
+          0.1
+        ]
+      },
+      {
+        "label": "Part_3",
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "orientation_deg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "center": [
+          0.0,
+          0.0,
+          0.1
+        ]
+      },
+      {
+        "label": "Part_2",
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "orientation_deg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "center": [
+          0.25,
+          0.0,
+          0.1
+        ]
+      },
+      {
+        "label": "Part_1",
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "orientation_deg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "center": [
+          -0.25,
+          0.0,
+          0.1
+        ]
+      },
+      {
+        "label": "Part_3",
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "orientation_deg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "center": [
+          0.0,
+          0.0,
+          0.1
+        ]
+      },
+      {
+        "label": "Part_2",
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "orientation_deg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "center": [
+          0.25,
+          0.0,
+          0.1
+        ]
+      },
+      {
+        "label": "Part_1",
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "orientation_deg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "center": [
+          -0.25,
+          0.0,
+          0.1
+        ]
+      },
+      {
+        "label": "Part_3",
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "orientation_deg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "center": [
+          0.0,
+          0.0,
+          0.1
+        ]
+      },
+      {
+        "label": "Part_2",
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "orientation_deg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "center": [
+          0.25,
+          0.0,
+          0.1
+        ]
+      },
+      {
+        "label": "Part_1",
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "orientation_deg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "center": [
+          -0.25,
+          0.0,
+          0.1
+        ]
+      },
+      {
+        "label": "Part_3",
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "orientation_deg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "center": [
+          0.0,
+          0.0,
+          0.1
+        ]
+      },
+      {
+        "label": "Part_2",
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "orientation_deg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "center": [
+          0.25,
+          0.0,
+          0.1
+        ]
+      },
+      {
+        "label": "Part_1",
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "orientation_deg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "center": [
+          -0.25,
+          0.0,
+          0.1
+        ]
+      },
+      {
+        "label": "Part_3",
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "orientation_deg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "center": [
+          0.0,
+          0.0,
+          0.1
+        ]
+      },
+      {
+        "label": "Part_2",
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "orientation_deg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "center": [
+          0.25,
+          0.0,
+          0.1
+        ]
+      },
+      {
+        "label": "Part_1",
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "orientation_deg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "center": [
+          -0.25,
+          0.0,
+          0.1
+        ]
+      }
+    ]
+  },
+  {
+    "part": "Light",
+    "slug": "light",
+    "count": 1,
+    "size": [
+      0.3,
+      0.3,
+      0.3
+    ],
+    "bbox_min": [
+      -0.15,
+      -0.15,
+      0.2
+    ],
+    "bbox_max": [
+      0.15,
+      0.15,
+      0.5
+    ],
+    "volume": 0.014,
+    "solids": 1,
+    "placements": [
+      {
+        "label": "Light",
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "orientation_deg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "center": [
+          0.0,
+          0.0,
+          0.35
+        ]
+      }
+    ]
+  },
+  {
+    "part": "R01005_v2",
+    "slug": "r01005_v2",
+    "count": 6,
+    "size": [
+      0.2,
+      0.54,
+      0.15
+    ],
+    "bbox_min": [
+      18.9,
+      1.256,
+      0.8
+    ],
+    "bbox_max": [
+      19.1,
+      1.796,
+      0.95
+    ],
+    "volume": 0.011,
+    "solids": 6,
+    "placements": [
+      {
+        "label": "R01005_v2",
+        "position": [
+          19.0,
+          1.526,
+          0.8
+        ],
+        "orientation_deg": [
+          -90.0,
+          -0.0,
+          -180.0
+        ],
+        "center": [
+          19.0,
+          1.526,
+          0.875
+        ]
+      },
+      {
+        "label": "R01005_v2",
+        "position": [
+          18.6,
+          11.176,
+          0.8
+        ],
+        "orientation_deg": [
+          -90.0,
+          -0.0,
+          180.0
+        ],
+        "center": [
+          18.6,
+          11.176,
+          0.875
+        ]
+      },
+      {
+        "label": "R01005_v2",
+        "position": [
+          10.809,
+          25.535,
+          0.8
+        ],
+        "orientation_deg": [
+          159.94,
+          -90.0,
+          69.86
+        ],
+        "center": [
+          10.809,
+          25.535,
+          0.875
+        ]
+      },
+      {
+        "label": "R01005_v2",
+        "position": [
+          9.0,
+          25.544,
+          0.8
+        ],
+        "orientation_deg": [
+          90.0,
+          0.0,
+          0.0
+        ],
+        "center": [
+          9.0,
+          25.544,
+          0.875
+        ]
+      },
+      {
+        "label": "R01005_v2",
+        "position": [
+          11.9,
+          11.194,
+          0.8
+        ],
+        "orientation_deg": [
+          90.0,
+          0.0,
+          -0.0
+        ],
+        "center": [
+          11.9,
+          11.194,
+          0.875
+        ]
+      },
+      {
+        "label": "R01005_v2",
+        "position": [
+          13.3,
+          11.194,
+          0.8
+        ],
+        "orientation_deg": [
+          90.0,
+          0.0,
+          -0.0
+        ],
+        "center": [
+          13.3,
+          11.194,
+          0.875
+        ]
+      }
+    ]
+  },
+  {
+    "part": "Anode_Bottom",
+    "slug": "anode_bottom",
+    "count": 1,
+    "size": [
+      0.6,
+      0.8,
+      0.02
+    ],
+    "bbox_min": [
+      0.2,
+      -0.4,
+      -0.0
+    ],
+    "bbox_max": [
+      0.8,
+      0.4,
+      0.02
+    ],
+    "volume": 0.007,
+    "solids": 1,
+    "placements": [
+      {
+        "label": "Anode_Bottom",
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "orientation_deg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "center": [
+          0.5,
+          0.0,
+          0.01
+        ]
+      }
+    ]
+  },
+  {
+    "part": "Cathode_Bottom",
+    "slug": "cathode_bottom",
+    "count": 1,
+    "size": [
+      0.4,
+      0.8,
+      0.02
+    ],
+    "bbox_min": [
+      -0.8,
+      -0.4,
+      0.0
+    ],
+    "bbox_max": [
+      -0.4,
+      0.4,
+      0.02
+    ],
+    "volume": 0.006,
+    "solids": 1,
+    "placements": [
+      {
+        "label": "Cathode_Bottom",
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "orientation_deg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "center": [
+          -0.6,
+          0.0,
+          0.01
+        ]
+      }
+    ]
+  },
+  {
+    "part": "Anode",
+    "slug": "anode",
+    "count": 1,
+    "size": [
+      0.4,
+      0.8,
+      0.02
+    ],
+    "bbox_min": [
+      0.4,
+      -0.4,
+      0.16
+    ],
+    "bbox_max": [
+      0.8,
+      0.4,
+      0.18
+    ],
+    "volume": 0.006,
+    "solids": 1,
+    "placements": [
+      {
+        "label": "Anode",
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "orientation_deg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "center": [
+          0.6,
+          0.0,
+          0.17
+        ]
+      }
+    ]
+  },
+  {
+    "part": "Cathode",
+    "slug": "cathode",
+    "count": 1,
+    "size": [
+      0.4,
+      0.8,
+      0.02
+    ],
+    "bbox_min": [
+      -0.8,
+      -0.4,
+      0.16
+    ],
+    "bbox_max": [
+      -0.4,
+      0.4,
+      0.18
+    ],
+    "volume": 0.006,
+    "solids": 1,
+    "placements": [
+      {
+        "label": "Cathode",
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "orientation_deg": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "center": [
+          -0.6,
+          0.0,
+          0.17
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,10 @@
+id,statement,rationale,parent,method,category
+SES-001,"The robot shall assemble a body, an electronics bay and four 2-DOF legs exclusively through named anchors and interfaces.","Every component is grounded or connected, so SesameRobot().check() returns no findings.",,test,functional
+SES-002,"Each leg shall turn its hip about a vertical servo axis and its knee about a horizontal servo axis, with the knee servo mounted in the foot.",Kinematics of the upstream robot: the femur carries a servo horn at both ends.,SES-001,test,mechanical
+SES-003,Every printed part shall match the upstream Sesame-ESP32-v122 solid with an exact shape IoU above 0.97.,The model stands in for the original print files; scripts/validate.py scores all twelve printed parts.,SES-001,test,mechanical
+SES-004,The four feet shall rest on the z = 0 floor plane in the stand pose.,Level stance at ride height before poses and gaits are applied.,SES-001,test,mechanical
+SES-005,The robot shall take the poses and the walk cycle of the upstream firmware from their servo angles.,A pose tried on the model is a pose the firmware can play; angles mean the same on every leg.,SES-001,test,functional
+SES-006,The robot shall reject joint angles outside the 180 degree travel of the servos as clocked on their horns.,"The knee stands at the end of its travel in the stand pose, so a foot cannot tuck under the body.",SES-005,test,safety
+SES-007,No leg shall clash with the body or with another leg by more than 0.5 mm in any named pose or walk keyframe.,Checked on the bounding boxes of the parts by SesameRobot.interference().,SES-005,test,mechanical
+SES-008,"Servos, horns, display, power switch, battery cells and screws shall come from the shared CADbuildr libraries.","Bought parts keep one definition; the project models only what is printed, plus the controller board layout.",SES-001,inspection,interface
+SES-009,"The robot shall use eight MG90S servos, one 0.96 in SSD1306 display, one ESP32-S2 board, one KCD1 switch and one 2S 14500 pack.",Parts list of the upstream build.,SES-001,inspection,interface

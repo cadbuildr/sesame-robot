@@ -1,0 +1,18 @@
+find_number,part_number,description,quantity,unit,make,material,notes
+1,SES-101,Sesame chassis,1,ea,make,PLA,
+2,SES-102,Sesame head shell,1,ea,make,PLA,
+3,SES-103,Sesame face plate,1,ea,make,PLA,
+4,SES-104,Sesame bottom cover,1,ea,make,PLA,
+5,SES-105,Sesame femur,2,ea,make,PLA,
+6,SES-106,Sesame foot (mirrored),2,ea,make,PLA,
+7,SES-107,Sesame femur (mirrored),2,ea,make,PLA,
+8,SES-108,Sesame foot,2,ea,make,PLA,
+9,SES-201,"0.96 in OLED display module, SSD1306, I2C",1,ea,buy,,
+10,SES-202,KCD1 rocker switch,1,ea,buy,,
+11,SES-203,Pan head self-tapping screw M2 x 5,22,ea,buy,,"servo ears, bottom cover, head"
+12,SES-204,"14500 Li-ion pack, 7.4 V 800 mAh (2S)",1,ea,buy,,"two cells side by side, with lead and connector"
+13,SES-205,LOLIN S2 Mini (ESP32-S2) board,1,ea,buy,,Lolin / WEMOS
+14,SES-206,MG90S metal-gear micro servo,8,ea,buy,,Tower Pro
+15,SES-207,"single-arm servo horn, 21T (supplied with the servo)",8,ea,buy,,
+16,SES-208,Pan head self-tapping screw M2.5 x 5,16,ea,buy,,servo horns into the femurs
+17,SES-209,Hook-up wire,1,set,buy,,power switch and display wiring

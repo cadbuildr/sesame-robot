@@ -1,0 +1,8 @@
+Sesame robot (CADbuildr edition)
+Copyright 2026 CADbuildr
+
+This project is a code-CAD re-implementation of the Sesame ESP32 quadruped
+robot (https://github.com/dorianborian/sesame-robot), designed by Dorian Todd
+and contributors, licensed under the Apache License, Version 2.0. Dimensions
+and part placements are measured from the upstream Fusion 360 STEP export
+(hardware/cad/Sesame-ESP32-v122.step); no upstream file is bundled here.

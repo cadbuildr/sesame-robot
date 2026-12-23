@@ -1,0 +1,20 @@
+@font-face { font-family: 'Pixelify Sans'; src: url(fonts/pixelify-sans-latin-wght-normal.woff2) format('woff2'); font-weight: 400 700; font-display: swap; }
+@font-face { font-family: 'Figtree'; src: url(fonts/figtree-latin-wght-normal.woff2) format('woff2'); font-weight: 300 900; font-display: swap; }
+:root {
+  --display: 'Pixelify Sans', ui-monospace, monospace; --display-weight: 560; --text: 'Figtree', system-ui, sans-serif; --h-track: -.01em; --h2: clamp(2.5rem, 4.6vw, 4.2rem);
+  --accent: #d2590c; --accent-deep: #a8430a; --paper: #fff8ea; --on-paper: #17343a; --code-bg: #17343a; --code-ink: #e4f3f3; --code-hi: #ffc062; --round: 10px;
+}
+h2 { line-height: .98; }
+/* figures in the text face: the pixel 7 and 2 are easy to misread */
+.fig { font-family: var(--text); font-weight: 750; letter-spacing: -.03em; }
+#eyes { position: absolute; inset: 0; width: 100%; height: 100%; }
+.first .say { max-width: 31rem; } .first h1 { font-size: clamp(3.1rem, 5.6vw, 5.4rem); line-height: .9; margin-bottom: 1.3rem; }
+.first .say p { font-size: 1.1875rem; }
+.poses { display: grid; grid-template-columns: repeat(3, 1fr); gap: .45rem; margin: 0 0 1.1rem; }
+.poses button { padding: .6rem .3rem; font-size: .9375rem; } .poses button[aria-pressed=true] { background: var(--accent); border-color: var(--accent); color: #fff; }
+.play .checks { grid-template-columns: 1fr 1fr; }
+.play .btns button { padding: .5rem .8rem; }
+@media (max-width: 860px) {
+  .first .say p { font-size: 1rem; } .first h1 { font-size: 3.1rem; } .first .say { margin-block: 65vh 0; }
+  .poses button { padding: .55rem .2rem; font-size: .875rem; } .poses { margin-bottom: .7rem; } .play .hint, .play .btns { display: none; }
+  }

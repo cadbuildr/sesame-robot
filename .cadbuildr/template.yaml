@@ -1,0 +1,20 @@
+# Hub project layer for the Sesame robot (docs: https://documentation.cadbuildr.com).
+extends: robotics
+
+# Model ids are the view files' stems: `cadbuildr artifact build` gives each
+# manifest entry the same id, so the 3D tab, a story's `entry:` and the
+# cadbuildr.io site name a model the same way. The first one is the default.
+models:
+  robot: { title: Standing, file: views/robot.py, description: "Stand pose, body held level" }
+  rest: { title: Resting, file: views/rest.py, description: "Belly on the floor, legs straight out" }
+  wave: { title: Waving, file: views/wave.py, description: "Front-left foot up, resting on the other three" }
+  leg: { title: One leg, file: views/leg.py, description: "Hip servo, femur, knee servo and foot, with every screw" }
+  body: { title: Body, file: views/body.py, description: "Chassis, head shell, display, power switch and bottom cover" }
+
+guidance: |
+  The robot is `SesameRobot` in `cadbuildr_projects/sesame_robot/cad/robot.py`; sub-assemblies are in
+  `cad/assemblies.py` and are joined on named anchors, never by coordinates. The printed parts (`cad/frame.py`,
+  `cad/leg.py`) match the upstream STEP to an exact IoU above 0.97: rerun `scripts/validate.py` after touching them.
+  Servos and horns come from cadbuildr-robotics, the display, switch, cells and board parts from
+  cadbuildr-electronics, the screws from cadbuildr-stdlib. After a geometry change, run `uv run pytest` and
+  `python bom/make_bom.py`, and commit bom/bom.csv.

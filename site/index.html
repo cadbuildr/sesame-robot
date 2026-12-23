@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sesame, a robot with a face</title>
+<meta name="description" content="The Sesame quadruped robot as parametric CAD code: twelve printed parts matched to the original, eight servos, and the poses of its own firmware. Scroll to meet it in 3D.">
+<meta property="og:title" content="Sesame, a robot with a face">
+<meta property="og:description" content="A small four-legged robot as parametric CAD code. Make it wave, walk and bow in 3D.">
+<meta property="og:image" content="https://cadbuildr--sesame-robot.cadbuildr.io/assets/img/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#7fd0d3">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/pixelify-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/rig.json" as="fetch" crossorigin>
+<link rel="stylesheet" href="assets/landmark.css">
+<link rel="stylesheet" href="assets/theme.css">
+</head>
+<body>
+<a class="skip" href="#record">Skip the 3D tour</a>
+<div class="backdrop" aria-hidden="true"><canvas id="eyes"></canvas></div>
+<canvas id="stage" tabindex="0" role="img" aria-label="3D model of the Sesame robot. Drag to turn it."></canvas>
+<div id="marks" aria-hidden="true"></div>
+<p class="wait" role="status">Loading the robot</p>
+<header class="bar"><a href="https://hub.cadbuildr.com/projects/cadbuildr/sesame-robot">CADbuildr</a><a href="#explore">Pose it yourself</a></header>
+
+<main>
+<div class="story">
+  <section class="first" data-view='{"tone":"hero","show":["shell","frame","femur_fl","foot_fl","femur_fr","foot_fr","femur_rl","foot_rl","femur_rr","foot_rr","hip_fl","hip_fr","hip_rl","hip_rr","femur_fl_kit","foot_fl_kit","femur_fr_kit","foot_fr_kit","femur_rl_kit","foot_rl_kit","femur_rr_kit","foot_rr_kit","electronics","screws"],"pose":"stand","ground":0.3,"az":52,"el":9,"at":[0,0,8.2],"span":25,"wide":17,"sky":["#d5f1ef","#7fd0d3"],"ink":["#143036"],"eyes":0.62}'>
+    <div class="say">
+      <h1>Sesame, a robot with a face</h1>
+      <p>Four legs, eight small servos and twelve printed parts, written as Python code. Scroll to meet it. Drag to turn it.</p>
+    </div>
+  </section>
+  <section data-view='{"show":["shell","frame","femur_fl","foot_fl","femur_fr","foot_fr","femur_rl","foot_rl","femur_rr","foot_rr","hip_fl","hip_fr","hip_rl","hip_rr","femur_fl_kit","foot_fl_kit","femur_fr_kit","foot_fr_kit","femur_rl_kit","foot_rl_kit","femur_rr_kit","foot_rr_kit","electronics","screws"],"pose":"wave","ground":0.3,"face":"happy","az":66,"el":10,"at":[0,0,6.2],"span":21,"wide":19,"sky":["#fff0cf","#ffc873"],"ink":["#3a2208"],"eyes":0.6}'>
+    <div class="say">
+      <h2>Hello!</h2>
+      <p>To wave, it folds the left front foot all the way up and settles on the other three. The body tips over with it.</p>
+      <dl class="facts"><div><dt>turn of the waving knee</dt><dd class="fig">180°</dd></div><div><dt>body tilt, found by resting it on its feet</dt><dd class="fig">16°</dd></div></dl>
+    </div>
+  </section>
+  <section data-view='{"show":["shell","frame","femur_fl","foot_fl","femur_fr","foot_fr","femur_rl","foot_rl","femur_rr","foot_rr","hip_fl","hip_fr","hip_rl","hip_rr","femur_fl_kit","foot_fl_kit","femur_fr_kit","foot_fr_kit","femur_rl_kit","foot_rl_kit","femur_rr_kit","foot_rr_kit","electronics","screws"],"pose":"walk","ground":0.3,"az":28,"el":12,"at":[0,0,6],"span":20,"wide":18,"sky":["#e4f3d8","#a5d08c"],"ink":["#17301a"],"eyes":0.5}'>
+    <div class="say">
+      <h2>A walk in four frames</h2>
+      <p>Diagonal feet swing together. One pair reaches forward while the other pushes back, then they trade places.</p>
+      <p>The servo angles are the ones in the robot’s own firmware.</p>
+      <dl class="facts"><div><dt>swing of each front hip</dt><dd class="fig">68°</dd></div><div><dt>poses and walking frames checked for clashes</dt><dd class="fig">12</dd></div></dl>
+    </div>
+  </section>
+  <section data-view='{"show":["shell","frame","femur_fl","foot_fl","femur_fr","foot_fr","femur_rl","foot_rl","femur_rr","foot_rr","hip_fl","hip_fr","hip_rl","hip_rr","femur_fl_kit","foot_fl_kit","femur_fr_kit","foot_fr_kit","femur_rl_kit","foot_rl_kit","femur_rr_kit","foot_rr_kit","electronics","screws"],"pose":"stand","lift":1,"ground":0.3,"az":128,"el":26,"at":[0,0,7.6],"span":17,"wide":17.5,"sky":["#e9e4fb","#b3a6e8"],"ink":["#231a45"],"eyes":0,"marks":[{"at":[-3.4,0.2,8.4],"text":"Power switch","side":"left"},{"at":[-1.9,0,5.9],"text":"Controller board"},{"at":[3.2,0,7.6],"text":"Display"}]}'>
+    <div class="say">
+      <h2>Lift the lid</h2>
+      <p>The head is one printed shell on four screws. Under it sit two battery cells with the controller board on top. The display looks out of the front, the power switch out of the back.</p>
+      <dl class="facts"><div><dt>battery, two 14500 cells</dt><dd class="fig">7.4 V</dd></div><div><dt>display</dt><dd class="fig">0.96 in</dd></div></dl>
+    </div>
+  </section>
+  <section data-view='{"show":["hip_fl","hip_fr","hip_rl","hip_rr","femur_fl_kit","foot_fl_kit","femur_fr_kit","foot_fr_kit","femur_rl_kit","foot_rl_kit","femur_rr_kit","foot_rr_kit","electronics","screws"],"pose":"stand","ground":0.3,"az":48,"el":16,"at":[0,0,5.4],"span":16,"wide":17,"sky":["#ffe3da","#f6a58c"],"ink":["#3d150b"],"eyes":0.4}'>
+    <div class="say">
+      <h2>Take the plastic away</h2>
+      <p>What is left is the shopping list. Every leg has one servo at the hip and one at the knee. Screws hold the rest.</p>
+      <dl class="facts"><div><dt>MG90S servos</dt><dd class="fig">8</dd></div><div><dt>self-tapping screws</dt><dd class="fig">38</dd></div></dl>
+    </div>
+  </section>
+  <section data-view='{"show":["femur_fr","foot_fr","hip_fr","femur_fr_kit","foot_fr_kit"],"pose":"knee","az":20,"el":10,"at":[4.9,-4.6,3.9],"span":9,"wide":9,"ground":0,"sky":["#d5f1ef","#8ccfd6"],"ink":["#143036"],"eyes":0}'>
+    <div class="say panel">
+      <h2>The knee is in the foot</h2>
+      <p>The lower servo is screwed into the foot itself. It pushes against the leg above, so when the knee bends, the servo moves with the foot.</p>
+      <dl class="facts"><div><dt>servos in each leg</dt><dd class="fig">2</dd></div><div><dt>horn screws in each leg</dt><dd class="fig">4</dd></div></dl>
+    </div>
+  </section>
+  <section data-view='{"show":["shell","frame","femur_fl","foot_fl","femur_fr","foot_fr","femur_rl","foot_rl","femur_rr","foot_rr"],"pose":"stand","apart":1,"az":62,"el":30,"at":[0,0,8.4],"span":27,"wide":27,"ground":0,"sky":["#fff3d8","#f7cf86"],"ink":["#3a2208"],"eyes":0}'>
+    <div class="say">
+      <h2>Twelve prints</h2>
+      <p>Each one is compared with the same part in the original design: the volume they share, divided by the volume they cover together. A perfect copy scores 1.</p>
+      <dl class="facts"><div><dt>best match, the face plate</dt><dd class="fig">0.997</dd></div><div><dt>lowest match, one of the femurs</dt><dd class="fig">0.973</dd></div></dl>
+    </div>
+  </section>
+  <section data-view='{"tone":"dark","show":["shell","frame","femur_fl","foot_fl","femur_fr","foot_fr","femur_rl","foot_rl","femur_rr","foot_rr","hip_fl","hip_fr","hip_rl","hip_rr","femur_fl_kit","foot_fl_kit","femur_fr_kit","foot_fr_kit","femur_rl_kit","foot_rl_kit","femur_rr_kit","foot_rr_kit","electronics","screws"],"pose":"rest","face":"shut","ground":0.7,"az":60,"el":14,"at":[0,0,4.6],"span":21,"wide":24,"night":0.75,"sky":["#1d4a55","#0c2027"],"ink":["#e9f8f8"],"eyes":0.8,"eyeColor":"79,214,224"}'>
+    <div class="say">
+      <h2>Then it lies down</h2>
+      <p>Knees at ninety degrees, feet straight out, belly on the floor.</p>
+    </div>
+  </section>
+  <section id="explore" class="play" data-view='{"free":true,"show":["shell","frame","femur_fl","foot_fl","femur_fr","foot_fr","femur_rl","foot_rl","femur_rr","foot_rr","hip_fl","hip_fr","hip_rl","hip_rr","femur_fl_kit","foot_fl_kit","femur_fr_kit","foot_fr_kit","femur_rl_kit","foot_rl_kit","femur_rr_kit","foot_rr_kit","electronics","screws"],"pose":"stand","ground":0.3,"az":52,"el":12,"at":[0,0,6.4],"span":27,"wide":20,"sky":["#d5f1ef","#7fd0d3"],"ink":["#143036"],"eyes":0.62}'>
+    <div class="sheet">
+      <h2>Your turn</h2>
+      <p class="hint">Pick a pose. Drag to turn the robot.</p>
+      <div class="poses" role="group" aria-label="Poses">
+        <button data-pose="stand" aria-pressed="false">Stand</button><button data-pose="wave" aria-pressed="false">Wave</button><button data-pose="walk" aria-pressed="false">Walk</button><button data-pose="bow" aria-pressed="false">Bow</button><button data-pose="pushup" aria-pressed="false">Push-up</button><button data-pose="crab" aria-pressed="false">Crab</button><button data-pose="shrug" aria-pressed="false">Shrug</button><button data-pose="dead" aria-pressed="false">Play dead</button><button data-pose="rest" aria-pressed="false">Rest</button>
+      </div>
+      <fieldset class="checks"><legend class="sr">Layers</legend>
+        <label><input type="checkbox" data-layer="shell">Head shell</label>
+        <label><input type="checkbox" data-layer="frame femur_fl foot_fl femur_fr foot_fr femur_rl foot_rl femur_rr foot_rr">Other prints</label>
+        <label><input type="checkbox" data-layer="hip_fl hip_fr hip_rl hip_rr femur_fl_kit foot_fl_kit femur_fr_kit foot_fr_kit femur_rl_kit foot_rl_kit femur_rr_kit foot_rr_kit">Servos</label>
+        <label><input type="checkbox" data-layer="electronics screws">Electronics</label>
+      </fieldset>
+      <div class="btns"><button data-zoom="1.4" aria-label="Zoom in">Closer</button><button data-zoom=".72" aria-label="Zoom out">Further</button></div>
+    </div>
+  </section>
+</div>
+
+<div class="paper" id="record">
+  <section class="wrap">
+    <h2>How close is it?</h2>
+    <p class="lead">The printed parts are measured against the original STEP file. Shared volume divided by covered volume, computed on the exact shapes: 1 would be a perfect copy.</p>
+    <div class="scroll" tabindex="0" role="region" aria-label="Match of each printed part with the original"><table>
+      <thead><tr><th>Printed part</th><th class="n">Pieces</th><th class="n">Match</th></tr></thead>
+      <tbody>
+        <tr><th>Face plate</th><td class="n">1</td><td class="n">0.997</td></tr>
+        <tr><th>Bottom cover</th><td class="n">1</td><td class="n">0.996</td></tr>
+        <tr><th>Chassis</th><td class="n">1</td><td class="n">0.994</td></tr>
+        <tr><th>Feet</th><td class="n">4</td><td class="n">0.980 to 0.984</td></tr>
+        <tr><th>Head shell</th><td class="n">1</td><td class="n">0.978</td></tr>
+        <tr><th>Femurs</th><td class="n">4</td><td class="n">0.973 to 0.977</td></tr>
+      </tbody></table></div>
+    <p class="lead">The bought parts keep the real dimensions of their library models. The original draws them simplified, so they match less: a servo scores 0.69 and the battery cells 0.74.</p>
+  </section>
+
+  <section class="wrap two">
+    <div><h2>What to buy</h2>
+      <p class="lead">The list is counted from the model, so it always fits the robot you see.</p>
+      <h3 style="margin-top:2.4rem">What is approximate</h3>
+      <ul class="list"><li>The positions of the chips on the controller board are estimated.</li><li>Wires are left out, apart from the short lead on each servo.</li><li>The display and the horn screws have no match score, because their shapes in the original file are not closed.</li></ul></div>
+    <div class="scroll" style="margin-top:0" tabindex="0" role="region" aria-label="Parts to buy"><table>
+      <thead><tr><th>Part</th><th class="n">Quantity</th></tr></thead>
+      <tbody>
+        <tr><th>MG90S metal-gear servo, with single-arm horn</th><td class="n">8</td></tr>
+        <tr><th>LOLIN S2 Mini board (ESP32-S2)</th><td class="n">1</td></tr>
+        <tr><th>0.96 in OLED display, SSD1306</th><td class="n">1</td></tr>
+        <tr><th>14500 Li-ion pack, 7.4 V 800 mAh</th><td class="n">1</td></tr>
+        <tr><th>KCD1 power switch</th><td class="n">1</td></tr>
+        <tr><th>Self-tapping screw M2 x 5</th><td class="n">22</td></tr>
+        <tr><th>Self-tapping screw M2.5 x 5</th><td class="n">16</td></tr>
+      </tbody></table></div>
+  </section>
+
+  <section class="wrap two">
+    <div><h2>It is all code</h2>
+      <p class="lead">A pose is a name or a pair of angles per leg. The robot settles on the floor by itself and reports any parts that would collide.</p></div>
+    <div>
+<pre style="margin-top:0" tabindex="0"><code><b>from</b> cadbuildr.foundation <b>import</b> show
+<b>from</b> cadbuildr_projects.sesame_robot <b>import</b> SesameRobot
+
+robot = SesameRobot(pose="wave", grounded=<b>True</b>)
+robot.interference()  <i># [] when nothing collides</i>
+show(robot)
+
+<i># or your own: hip and knee, in degrees</i>
+show(SesameRobot(pose={"front_left": (20, 40)}))</code></pre></div>
+  </section>
+
+  <div class="end"><section class="wrap">
+    <h2>Meet the maker</h2>
+    <p class="lead">Sesame is designed by <a href="https://www.doriantodd.com/">Dorian Todd</a>, who shares <a href="https://github.com/dorianborian/sesame-robot">the original files, firmware and build guide</a> under Apache-2.0. This is an independent model of it, under the same licence.</p>
+    <div class="btns"><a class="btn main" href="https://hub.cadbuildr.com/projects/cadbuildr/sesame-robot">Open on CADbuildr Hub</a><a class="btn" href="#explore">Back to the robot</a></div>
+    <footer class="foot"><span>Built with CADbuildr. Not made or endorsed by the makers of the parts it uses.</span><a href="https://cadbuildr.com">cadbuildr.com</a></footer>
+  </section></div>
+</div>
+</main>
+
+<script id="model" type="application/json">{"layers":{"shell":{"src":"assets/models/shell.glb"},"frame":{"src":"assets/models/frame.glb"},"femur_fl":{"src":"assets/models/femur_fl.glb"},"foot_fl":{"src":"assets/models/foot_fl.glb"},"femur_fr":{"src":"assets/models/femur_fr.glb"},"foot_fr":{"src":"assets/models/foot_fr.glb"},"femur_rl":{"src":"assets/models/femur_rl.glb"},"foot_rl":{"src":"assets/models/foot_rl.glb"},"femur_rr":{"src":"assets/models/femur_rr.glb"},"foot_rr":{"src":"assets/models/foot_rr.glb"},"hip_fl":{"src":"assets/models/hip_fl.glb"},"hip_fr":{"src":"assets/models/hip_fr.glb"},"hip_rl":{"src":"assets/models/hip_rl.glb"},"hip_rr":{"src":"assets/models/hip_rr.glb"},"femur_fl_kit":{"src":"assets/models/femur_fl_kit.glb"},"foot_fl_kit":{"src":"assets/models/foot_fl_kit.glb"},"femur_fr_kit":{"src":"assets/models/femur_fr_kit.glb"},"foot_fr_kit":{"src":"assets/models/foot_fr_kit.glb"},"femur_rl_kit":{"src":"assets/models/femur_rl_kit.glb"},"foot_rl_kit":{"src":"assets/models/foot_rl_kit.glb"},"femur_rr_kit":{"src":"assets/models/femur_rr_kit.glb"},"foot_rr_kit":{"src":"assets/models/foot_rr_kit.glb"},"electronics":{"src":"assets/models/electronics.glb"},"screws":{"src":"assets/models/screws.glb"}},"materials":{"#1f1f22":{"color":"#40434d","roughness":0.5},"#26262b":{"color":"#4b4f5c","roughness":0.55},"#202020":{"color":"#454852"},"#1b1b1b":{"color":"#40434d"},"#f2a01e":{"color":"#f59a1c","roughness":0.62},"#4fd6e0":{"color":"#5fe3ec","lit":"#4fd6e0","share":1,"room":[90,90,90]},"#9ea4ab":{"metalness":0.6,"roughness":0.35}},"ground":{"z":0,"r":17,"color":"#17343a"},"mid":[0,0,5],"reach":16,"shadowReach":15,"sun":[20,50],"exposure":1.08}</script>
+<script type="module" src="assets/landmark.js"></script>
+<script type="module" src="assets/robot.js"></script>
+</body>
+</html>
