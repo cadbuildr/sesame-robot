@@ -62,5 +62,6 @@ dir = "site"
 
 # Hub project page.
 [tool.cadbuildr.hub]
+kind = "project"
 description = "The Sesame ESP32 quadruped robot as parametric Python CAD: printed parts matched to the original, real servos, display and screws, and the firmware's own poses."
 preview = "preview.png"
