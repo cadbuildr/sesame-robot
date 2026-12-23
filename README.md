@@ -7,9 +7,16 @@ Dorian Todd, built with CADbuildr Foundation. The printed parts match the
 original STEP model, the bought parts come from shared CADbuildr libraries,
 and the robot takes the poses of the original firmware.
 
+[Project page](https://cadbuildr--sesame-robot.cadbuildr.io/) ·
+[Turn it around in 3D](https://hub.cadbuildr.com/projects/cadbuildr/sesame-robot) ·
+[Original project](https://github.com/dorianborian/sesame-robot)
+
 ## Install
 
+You need [uv](https://docs.astral.sh/uv/).
+
 ```bash
+git clone https://github.com/cadbuildr/sesame-robot && cd sesame-robot
 uv sync
 uv run pytest
 ```

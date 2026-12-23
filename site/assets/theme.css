@@ -18,3 +18,6 @@ h2 { line-height: .98; }
   .first .say p { font-size: 1rem; } .first h1 { font-size: 3.1rem; } .first .say { margin-block: 65vh 0; }
   .poses button { padding: .55rem .2rem; font-size: .875rem; } .poses { margin-bottom: .7rem; } .play .hint, .play .btns { display: none; }
   }
+
+/* Dragging the robot must not select the text over it */
+.story { -webkit-user-select: none; user-select: none; }
