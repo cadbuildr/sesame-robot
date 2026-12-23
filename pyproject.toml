@@ -53,6 +53,9 @@ explicit = true
 cadbuildr-electronics = { index = "cadbuildr-hub" }
 cadbuildr-robotics = { index = "cadbuildr-hub" }
 
+[tool.cadbuildr]
+entrypoint = "main.py"
+
 [tool.cadbuildr.project]
 template = "robotics"
 
