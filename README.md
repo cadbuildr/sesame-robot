@@ -75,7 +75,7 @@ cadbuildr_projects/sesame_robot/
   cad/robot.py         the robot, poses, walk, clash check
   cad/bom.py           bill of materials rows
   render.py            kernel-api rendering and shaded views
-  validation.py        list of validated parts, exact shape IoU, overlays
+  validation.py        list of validated parts, overlays
 bom/                   bom.csv, written by make_bom.py
 reference/             manifest.json: sizes, volumes and placements in the STEP
 scripts/               extract_reference.py, validate.py, render_views.py
@@ -83,25 +83,10 @@ views/                 the 3D views of the project page
 site/                  the web page: 3D layers in assets/models, joint axes and poses in assets/rig.json
 ```
 
-## Fidelity
+## Validation
 
-`scripts/validate.py` compares each part with its solid in
-`Sesame-ESP32-v122.step`: volume of the exact intersection over volume of the
-union (IoU). Every printed part scores above **0.97**.
-
-| Printed part | IoU |
-|---|---|
-| Chassis | 0.994 |
-| Bottom cover | 0.996 |
-| Head shell | 0.978 |
-| Face plate | 0.997 |
-| Femurs L1 / L2 / R1 / R2 | 0.977 / 0.977 / 0.976 / 0.973 |
-| Feet L3 / L4 / R3 / R4 | 0.980 / 0.984 / 0.984 / 0.981 |
-
-Bought parts follow the dimensions of their library, not the simplified shapes
-drawn in the STEP, so their IoU is lower: servo 0.69, battery cells 0.74, ear
-screw 0.57, power switch 0.27. The display and the horn screw have no score:
-their meshes in the STEP do not close.
+The printed parts can be checked against the original STEP file. Bought parts
+follow the dimensions of their library, not the simplified shapes drawn there.
 
 ```bash
 export CAD_COMPILE_API_BASE_URL=http://localhost:8087   # any CADbuildr kernel-api
